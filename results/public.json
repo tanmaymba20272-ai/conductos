@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T10:54:24+00:00",
+  "generated_at": "2026-11-30T11:48:26+00:00",
   "model": "jev-1.14.0",
   "evaluated_split": "test",
   "n_total": 2000,
@@ -10,15 +10,15 @@
     "tune": {
       "n": 450,
       "accuracy": {
-        "value": 0.8311111111111111,
+        "value": 0.8288888888888889,
         "ci95": [
-          0.7937251984095318,
-          0.8628915595077681
+          0.7913442697152502,
+          0.86086566432341
         ]
       },
       "calibration": {
         "raw": {
-          "ece": 0.03982222222222225,
+          "ece": 0.042088888888888926,
           "bins": [
             {
               "lo": 0.0,
@@ -44,136 +44,136 @@
             {
               "lo": 0.3,
               "hi": 0.4,
-              "n": 8,
-              "mean_p": 0.3575,
-              "accuracy": 0.25
+              "n": 9,
+              "mean_p": 0.3511111111111111,
+              "accuracy": 0.2222222222222222
             },
             {
               "lo": 0.4,
               "hi": 0.5,
-              "n": 10,
-              "mean_p": 0.442,
-              "accuracy": 0.5
+              "n": 13,
+              "mean_p": 0.45692307692307704,
+              "accuracy": 0.46153846153846156
             },
             {
               "lo": 0.5,
               "hi": 0.6,
               "n": 34,
-              "mean_p": 0.5482352941176472,
-              "accuracy": 0.47058823529411764
+              "mean_p": 0.5561764705882353,
+              "accuracy": 0.5882352941176471
             },
             {
               "lo": 0.6,
               "hi": 0.7,
-              "n": 22,
-              "mean_p": 0.6581818181818181,
-              "accuracy": 0.6363636363636364
+              "n": 23,
+              "mean_p": 0.65,
+              "accuracy": 0.4782608695652174
             },
             {
               "lo": 0.7,
               "hi": 0.8,
-              "n": 34,
-              "mean_p": 0.7517647058823529,
-              "accuracy": 0.6470588235294118
+              "n": 35,
+              "mean_p": 0.7577142857142857,
+              "accuracy": 0.6571428571428571
             },
             {
               "lo": 0.8,
               "hi": 0.9,
-              "n": 66,
-              "mean_p": 0.8453030303030303,
-              "accuracy": 0.7272727272727273
+              "n": 57,
+              "mean_p": 0.846140350877193,
+              "accuracy": 0.7543859649122807
             },
             {
               "lo": 0.9,
               "hi": 1.0,
-              "n": 276,
-              "mean_p": 0.9746739130434783,
-              "accuracy": 0.967391304347826
+              "n": 279,
+              "mean_p": 0.9746594982078853,
+              "accuracy": 0.9605734767025089
             }
           ]
         },
         "recalibrated": {
-          "ece": 0.043990042117472435,
+          "ece": 0.032837557550535273,
           "bins": [
             {
               "lo": 0.0,
               "hi": 0.1,
-              "n": 6,
-              "mean_p": 0.0,
-              "accuracy": 0.16666666666666666
+              "n": 5,
+              "mean_p": 0.009049773755656115,
+              "accuracy": 0.2
             },
             {
               "lo": 0.1,
               "hi": 0.2,
-              "n": 2,
-              "mean_p": 0.10980392156862753,
-              "accuracy": 0.5
+              "n": 1,
+              "mean_p": 0.11428571428571416,
+              "accuracy": 1.0
             },
             {
               "lo": 0.2,
               "hi": 0.3,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
+              "n": 5,
+              "mean_p": 0.26643371878665983,
+              "accuracy": 0.4
             },
             {
               "lo": 0.3,
               "hi": 0.4,
-              "n": 10,
-              "mean_p": 0.38409630946395645,
-              "accuracy": 0.5
+              "n": 7,
+              "mean_p": 0.36769264327403856,
+              "accuracy": 0.5714285714285714
             },
             {
               "lo": 0.4,
               "hi": 0.5,
-              "n": 17,
-              "mean_p": 0.43519927041773454,
-              "accuracy": 0.7058823529411765
+              "n": 19,
+              "mean_p": 0.4513950114732936,
+              "accuracy": 0.5263157894736842
             },
             {
               "lo": 0.5,
               "hi": 0.6,
-              "n": 33,
-              "mean_p": 0.5529478580335319,
-              "accuracy": 0.48484848484848486
+              "n": 36,
+              "mean_p": 0.5407916476673343,
+              "accuracy": 0.5277777777777778
             },
             {
               "lo": 0.6,
               "hi": 0.7,
-              "n": 44,
-              "mean_p": 0.6546314267131652,
-              "accuracy": 0.7045454545454546
+              "n": 48,
+              "mean_p": 0.6459752995077496,
+              "accuracy": 0.6666666666666666
             },
             {
               "lo": 0.7,
               "hi": 0.8,
-              "n": 48,
-              "mean_p": 0.7408819928925285,
-              "accuracy": 0.625
+              "n": 26,
+              "mean_p": 0.7523681216939395,
+              "accuracy": 0.6153846153846154
             },
             {
               "lo": 0.8,
               "hi": 0.9,
-              "n": 42,
-              "mean_p": 0.8497665393514959,
-              "accuracy": 0.8333333333333334
+              "n": 50,
+              "mean_p": 0.8487148159305457,
+              "accuracy": 0.86
             },
             {
               "lo": 0.9,
               "hi": 1.0,
-              "n": 248,
-              "mean_p": 0.9861227848242315,
-              "accuracy": 0.9798387096774194
+              "n": 253,
+              "mean_p": 0.983523488096766,
+              "accuracy": 0.9683794466403162
             }
           ]
         }
       },
       "threshold": {
-        "threshold": 0.8708609271523179,
-        "coverage": 0.5755555555555556,
-        "n": 259,
-        "precision": 0.9768339768339769,
-        "precision_lower": 0.9503887808788517
+        "threshold": 0.9179411764705881,
+        "coverage": 0.5266666666666666,
+        "n": 237,
+        "precision": 0.9789029535864979,
+        "precision_lower": 0.9515723259426637
       }
     },
     "test": {
@@ -187,7 +187,7 @@
       },
       "calibration": {
         "raw": {
-          "ece": 0.09245999999999993,
+          "ece": 0.09601999999999988,
           "bins": [
             {
               "lo": 0.0,
@@ -213,136 +213,136 @@
             {
               "lo": 0.3,
               "hi": 0.4,
-              "n": 3,
-              "mean_p": 0.37333333333333335,
-              "accuracy": 0.3333333333333333
+              "n": 6,
+              "mean_p": 0.37166666666666665,
+              "accuracy": 0.5
             },
             {
               "lo": 0.4,
               "hi": 0.5,
-              "n": 19,
-              "mean_p": 0.44157894736842107,
-              "accuracy": 0.5263157894736842
+              "n": 12,
+              "mean_p": 0.4491666666666667,
+              "accuracy": 0.5833333333333334
             },
             {
               "lo": 0.5,
               "hi": 0.6,
-              "n": 38,
-              "mean_p": 0.5463157894736842,
-              "accuracy": 0.5263157894736842
+              "n": 44,
+              "mean_p": 0.543409090909091,
+              "accuracy": 0.5454545454545454
             },
             {
               "lo": 0.6,
               "hi": 0.7,
-              "n": 41,
-              "mean_p": 0.6578048780487804,
-              "accuracy": 0.5609756097560976
+              "n": 36,
+              "mean_p": 0.6502777777777777,
+              "accuracy": 0.4722222222222222
             },
             {
               "lo": 0.7,
               "hi": 0.8,
-              "n": 38,
-              "mean_p": 0.7536842105263157,
-              "accuracy": 0.47368421052631576
+              "n": 42,
+              "mean_p": 0.7514285714285714,
+              "accuracy": 0.5714285714285714
             },
             {
               "lo": 0.8,
               "hi": 0.9,
               "n": 63,
-              "mean_p": 0.8485714285714286,
-              "accuracy": 0.6349206349206349
+              "mean_p": 0.8525396825396825,
+              "accuracy": 0.6031746031746031
             },
             {
               "lo": 0.9,
               "hi": 1.0,
-              "n": 298,
-              "mean_p": 0.9754026845637582,
-              "accuracy": 0.9228187919463087
+              "n": 297,
+              "mean_p": 0.9759595959595958,
+              "accuracy": 0.9225589225589226
             }
           ]
         },
         "recalibrated": {
-          "ece": 0.07046548997101423,
+          "ece": 0.0689119837163181,
           "bins": [
             {
               "lo": 0.0,
               "hi": 0.1,
-              "n": 2,
-              "mean_p": 0.05640423031727386,
-              "accuracy": 0.0
+              "n": 1,
+              "mean_p": 0.06349206349206356,
+              "accuracy": 1.0
             },
             {
               "lo": 0.1,
               "hi": 0.2,
-              "n": 3,
-              "mean_p": 0.1754798276537409,
-              "accuracy": 0.3333333333333333
+              "n": 0,
+              "mean_p": null,
+              "accuracy": null
             },
             {
               "lo": 0.2,
               "hi": 0.3,
-              "n": 4,
-              "mean_p": 0.24441833137485314,
-              "accuracy": 0.75
+              "n": 3,
+              "mean_p": 0.2539682539682539,
+              "accuracy": 0.3333333333333333
             },
             {
               "lo": 0.3,
               "hi": 0.4,
               "n": 7,
-              "mean_p": 0.3384253819036429,
-              "accuracy": 0.42857142857142855
+              "mean_p": 0.34340136054421777,
+              "accuracy": 0.7142857142857143
             },
             {
               "lo": 0.4,
               "hi": 0.5,
-              "n": 21,
-              "mean_p": 0.4704614034324181,
-              "accuracy": 0.5714285714285714
+              "n": 17,
+              "mean_p": 0.4642533936651584,
+              "accuracy": 0.4117647058823529
             },
             {
               "lo": 0.5,
               "hi": 0.6,
-              "n": 45,
-              "mean_p": 0.5580229903105722,
-              "accuracy": 0.5111111111111111
+              "n": 78,
+              "mean_p": 0.5421036565773407,
+              "accuracy": 0.5256410256410257
             },
             {
               "lo": 0.6,
               "hi": 0.7,
-              "n": 63,
-              "mean_p": 0.6414513490581418,
-              "accuracy": 0.5396825396825397
+              "n": 45,
+              "mean_p": 0.6557727652464496,
+              "accuracy": 0.6
             },
             {
               "lo": 0.7,
               "hi": 0.8,
-              "n": 57,
-              "mean_p": 0.7381186575507396,
-              "accuracy": 0.631578947368421
+              "n": 10,
+              "mean_p": 0.7406604747162022,
+              "accuracy": 0.4
             },
             {
               "lo": 0.8,
               "hi": 0.9,
-              "n": 36,
-              "mean_p": 0.8680831493745402,
-              "accuracy": 0.8333333333333334
+              "n": 74,
+              "mean_p": 0.8443889062155316,
+              "accuracy": 0.7162162162162162
             },
             {
               "lo": 0.9,
               "hi": 1.0,
-              "n": 262,
-              "mean_p": 0.9886507254436075,
-              "accuracy": 0.9351145038167938
+              "n": 265,
+              "mean_p": 0.9853118756936737,
+              "accuracy": 0.9358490566037736
             }
           ]
         }
       },
       "at_threshold": {
-        "threshold": 0.8708609271523179,
-        "coverage": 0.552,
-        "n": 276,
-        "precision": 0.9311594202898551,
-        "precision_lower": 0.8949915317998219,
+        "threshold": 0.9179411764705881,
+        "coverage": 0.53,
+        "n": 265,
+        "precision": 0.9358490566037736,
+        "precision_lower": 0.8996766531949878,
         "passes": false
       }
     }
@@ -352,184 +352,15 @@
     "tune": {
       "n": 450,
       "accuracy": {
-        "value": 0.9066666666666666,
+        "value": 0.9022222222222223,
         "ci95": [
-          0.8762402251584427,
-          0.9302085446326034
+          0.8712799839898335,
+          0.9263551380439334
         ]
       },
       "calibration": {
         "raw": {
-          "ece": 0.023599999999999885,
-          "bins": [
-            {
-              "lo": 0.0,
-              "hi": 0.1,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
-            },
-            {
-              "lo": 0.1,
-              "hi": 0.2,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
-            },
-            {
-              "lo": 0.2,
-              "hi": 0.3,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
-            },
-            {
-              "lo": 0.3,
-              "hi": 0.4,
-              "n": 1,
-              "mean_p": 0.35,
-              "accuracy": 0.0
-            },
-            {
-              "lo": 0.4,
-              "hi": 0.5,
-              "n": 4,
-              "mean_p": 0.44999999999999996,
-              "accuracy": 1.0
-            },
-            {
-              "lo": 0.5,
-              "hi": 0.6,
-              "n": 22,
-              "mean_p": 0.5509090909090909,
-              "accuracy": 0.5909090909090909
-            },
-            {
-              "lo": 0.6,
-              "hi": 0.7,
-              "n": 14,
-              "mean_p": 0.6628571428571428,
-              "accuracy": 0.6428571428571429
-            },
-            {
-              "lo": 0.7,
-              "hi": 0.8,
-              "n": 27,
-              "mean_p": 0.748148148148148,
-              "accuracy": 0.7037037037037037
-            },
-            {
-              "lo": 0.8,
-              "hi": 0.9,
-              "n": 52,
-              "mean_p": 0.849423076923077,
-              "accuracy": 0.8076923076923077
-            },
-            {
-              "lo": 0.9,
-              "hi": 1.0,
-              "n": 330,
-              "mean_p": 0.9834545454545454,
-              "accuracy": 0.9727272727272728
-            }
-          ]
-        },
-        "recalibrated": {
-          "ece": 0.023068192349634604,
-          "bins": [
-            {
-              "lo": 0.0,
-              "hi": 0.1,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
-            },
-            {
-              "lo": 0.1,
-              "hi": 0.2,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
-            },
-            {
-              "lo": 0.2,
-              "hi": 0.3,
-              "n": 1,
-              "mean_p": 0.22119815668202758,
-              "accuracy": 1.0
-            },
-            {
-              "lo": 0.3,
-              "hi": 0.4,
-              "n": 0,
-              "mean_p": null,
-              "accuracy": null
-            },
-            {
-              "lo": 0.4,
-              "hi": 0.5,
-              "n": 6,
-              "mean_p": 0.46108409470478434,
-              "accuracy": 0.8333333333333334
-            },
-            {
-              "lo": 0.5,
-              "hi": 0.6,
-              "n": 9,
-              "mean_p": 0.5667026068772665,
-              "accuracy": 0.5555555555555556
-            },
-            {
-              "lo": 0.6,
-              "hi": 0.7,
-              "n": 30,
-              "mean_p": 0.6542590980401621,
-              "accuracy": 0.7
-            },
-            {
-              "lo": 0.7,
-              "hi": 0.8,
-              "n": 48,
-              "mean_p": 0.7552066014378157,
-              "accuracy": 0.7083333333333334
-            },
-            {
-              "lo": 0.8,
-              "hi": 0.9,
-              "n": 34,
-              "mean_p": 0.856449930594794,
-              "accuracy": 0.8529411764705882
-            },
-            {
-              "lo": 0.9,
-              "hi": 1.0,
-              "n": 322,
-              "mean_p": 0.9830019386717939,
-              "accuracy": 0.9720496894409938
-            }
-          ]
-        }
-      },
-      "threshold": {
-        "threshold": 0.9179612096700063,
-        "coverage": 0.7133333333333334,
-        "n": 321,
-        "precision": 0.9750778816199377,
-        "precision_lower": 0.9516003831387192
-      }
-    },
-    "test": {
-      "n": 500,
-      "accuracy": {
-        "value": 0.826,
-        "ci95": [
-          0.790317702710052,
-          0.856711046007799
-        ]
-      },
-      "calibration": {
-        "raw": {
-          "ece": 0.0835000000000002,
+          "ece": 0.023333333333333532,
           "bins": [
             {
               "lo": 0.0,
@@ -563,48 +394,142 @@
               "lo": 0.4,
               "hi": 0.5,
               "n": 5,
-              "mean_p": 0.44799999999999995,
-              "accuracy": 0.6
+              "mean_p": 0.45,
+              "accuracy": 0.4
             },
             {
               "lo": 0.5,
               "hi": 0.6,
-              "n": 28,
-              "mean_p": 0.5517857142857142,
-              "accuracy": 0.5357142857142857
+              "n": 23,
+              "mean_p": 0.5547826086956521,
+              "accuracy": 0.6521739130434783
             },
             {
               "lo": 0.6,
               "hi": 0.7,
-              "n": 24,
-              "mean_p": 0.66,
-              "accuracy": 0.5
+              "n": 21,
+              "mean_p": 0.653809523809524,
+              "accuracy": 0.6190476190476191
             },
             {
               "lo": 0.7,
               "hi": 0.8,
-              "n": 33,
-              "mean_p": 0.7472727272727273,
-              "accuracy": 0.5454545454545454
+              "n": 23,
+              "mean_p": 0.7660869565217392,
+              "accuracy": 0.7391304347826086
             },
             {
               "lo": 0.8,
               "hi": 0.9,
-              "n": 58,
-              "mean_p": 0.8510344827586207,
-              "accuracy": 0.6379310344827587
+              "n": 43,
+              "mean_p": 0.8486046511627907,
+              "accuracy": 0.7674418604651163
             },
             {
               "lo": 0.9,
               "hi": 1.0,
-              "n": 352,
-              "mean_p": 0.9820454545454548,
-              "accuracy": 0.9318181818181818
+              "n": 335,
+              "mean_p": 0.9825970149253733,
+              "accuracy": 0.9731343283582089
             }
           ]
         },
         "recalibrated": {
-          "ece": 0.08049464803336584,
+          "ece": 0.020595170173605494,
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "n": 0,
+              "mean_p": null,
+              "accuracy": null
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "n": 1,
+              "mean_p": 0.1666666666666668,
+              "accuracy": 1.0
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.3,
+              "n": 1,
+              "mean_p": 0.2647058823529413,
+              "accuracy": 0.0
+            },
+            {
+              "lo": 0.3,
+              "hi": 0.4,
+              "n": 2,
+              "mean_p": 0.3611111111111111,
+              "accuracy": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 3,
+              "mean_p": 0.4607464607464608,
+              "accuracy": 0.6666666666666666
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 20,
+              "mean_p": 0.5629290318806706,
+              "accuracy": 0.65
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.7,
+              "n": 22,
+              "mean_p": 0.6545821338804926,
+              "accuracy": 0.6818181818181818
+            },
+            {
+              "lo": 0.7,
+              "hi": 0.8,
+              "n": 42,
+              "mean_p": 0.7461854699160403,
+              "accuracy": 0.7380952380952381
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "n": 32,
+              "mean_p": 0.8414833042189678,
+              "accuracy": 0.8125
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "n": 327,
+              "mean_p": 0.9806311347963346,
+              "accuracy": 0.9694189602446484
+            }
+          ]
+        }
+      },
+      "threshold": {
+        "threshold": 0.8999999999999998,
+        "coverage": 0.7133333333333334,
+        "n": 321,
+        "precision": 0.9750778816199377,
+        "precision_lower": 0.9516003831387192
+      }
+    },
+    "test": {
+      "n": 500,
+      "accuracy": {
+        "value": 0.826,
+        "ci95": [
+          0.790317702710052,
+          0.856711046007799
+        ]
+      },
+      "calibration": {
+        "raw": {
+          "ece": 0.08668,
           "bins": [
             {
               "lo": 0.0,
@@ -630,9 +555,84 @@
             {
               "lo": 0.3,
               "hi": 0.4,
-              "n": 3,
-              "mean_p": 0.3485838779956429,
-              "accuracy": 0.6666666666666666
+              "n": 1,
+              "mean_p": 0.37,
+              "accuracy": 1.0
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 4,
+              "mean_p": 0.46,
+              "accuracy": 0.75
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 30,
+              "mean_p": 0.5436666666666667,
+              "accuracy": 0.5333333333333333
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.7,
+              "n": 22,
+              "mean_p": 0.6495454545454544,
+              "accuracy": 0.45454545454545453
+            },
+            {
+              "lo": 0.7,
+              "hi": 0.8,
+              "n": 33,
+              "mean_p": 0.7512121212121212,
+              "accuracy": 0.5757575757575758
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "n": 54,
+              "mean_p": 0.8488888888888888,
+              "accuracy": 0.6481481481481481
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "n": 356,
+              "mean_p": 0.9812359550561798,
+              "accuracy": 0.9241573033707865
+            }
+          ]
+        },
+        "recalibrated": {
+          "ece": 0.07675638807887791,
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "n": 1,
+              "mean_p": 0.0,
+              "accuracy": 1.0
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "n": 0,
+              "mean_p": null,
+              "accuracy": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.3,
+              "n": 1,
+              "mean_p": 0.25,
+              "accuracy": 1.0
+            },
+            {
+              "lo": 0.3,
+              "hi": 0.4,
+              "n": 0,
+              "mean_p": null,
+              "accuracy": null
             },
             {
               "lo": 0.4,
@@ -644,47 +644,47 @@
             {
               "lo": 0.5,
               "hi": 0.6,
-              "n": 2,
-              "mean_p": 0.5446623093681919,
-              "accuracy": 0.5
+              "n": 29,
+              "mean_p": 0.5332568040478791,
+              "accuracy": 0.5517241379310345
             },
             {
               "lo": 0.6,
               "hi": 0.7,
-              "n": 53,
-              "mean_p": 0.6627113260202099,
-              "accuracy": 0.5094339622641509
+              "n": 43,
+              "mean_p": 0.6756392718089025,
+              "accuracy": 0.5116279069767442
             },
             {
               "lo": 0.7,
               "hi": 0.8,
-              "n": 73,
-              "mean_p": 0.7623082777192366,
-              "accuracy": 0.589041095890411
+              "n": 34,
+              "mean_p": 0.7474825827767004,
+              "accuracy": 0.5588235294117647
             },
             {
               "lo": 0.8,
               "hi": 0.9,
-              "n": 24,
-              "mean_p": 0.8341731266149871,
-              "accuracy": 0.75
+              "n": 52,
+              "mean_p": 0.838307525807526,
+              "accuracy": 0.7115384615384616
             },
             {
               "lo": 0.9,
               "hi": 1.0,
-              "n": 345,
-              "mean_p": 0.9809025838857924,
-              "accuracy": 0.9333333333333333
+              "n": 340,
+              "mean_p": 0.979511039743075,
+              "accuracy": 0.9323529411764706
             }
           ]
         }
       },
       "at_threshold": {
-        "threshold": 0.9179612096700063,
-        "coverage": 0.668,
-        "n": 334,
-        "precision": 0.9341317365269461,
-        "precision_lower": 0.9022875403368168,
+        "threshold": 0.8999999999999998,
+        "coverage": 0.68,
+        "n": 340,
+        "precision": 0.9323529411764706,
+        "precision_lower": 0.9005409802381236,
         "passes": false
       }
     }
@@ -693,15 +693,15 @@
     "cb_account_servicing": {
       "line": "Consumer Banking",
       "support": 40,
-      "precision": 0.7837837837837838,
-      "recall": 0.725,
+      "precision": 0.7714285714285715,
+      "recall": 0.675,
       "judged": true
     },
     "cb_fraud_disputes": {
       "line": "Consumer Banking",
       "support": 94,
-      "precision": 0.7327586206896551,
-      "recall": 0.9042553191489362,
+      "precision": 0.7241379310344828,
+      "recall": 0.8936170212765957,
       "judged": true
     },
     "cb_opening_onboarding": {
@@ -714,7 +714,7 @@
     "cb_fees_overdraft": {
       "line": "Consumer Banking",
       "support": 15,
-      "precision": 0.8666666666666667,
+      "precision": 0.9285714285714286,
       "recall": 0.8666666666666667,
       "judged": false
     },
@@ -728,22 +728,22 @@
     "ca_card_personal_loan_servicing": {
       "line": "Card Services & Auto",
       "support": 76,
-      "precision": 0.847457627118644,
-      "recall": 0.6578947368421053,
+      "precision": 0.8666666666666667,
+      "recall": 0.6842105263157895,
       "judged": true
     },
     "ca_card_disputes": {
       "line": "Card Services & Auto",
       "support": 85,
-      "precision": 0.868421052631579,
+      "precision": 0.8571428571428571,
       "recall": 0.7764705882352941,
       "judged": true
     },
     "ca_collections_recoveries": {
       "line": "Card Services & Auto",
       "support": 33,
-      "precision": 0.8529411764705882,
-      "recall": 0.8787878787878788,
+      "precision": 0.8235294117647058,
+      "recall": 0.8484848484848485,
       "judged": true
     },
     "ca_card_applications": {
@@ -784,14 +784,14 @@
     "sh_closures_restrictions": {
       "line": "Shared",
       "support": 72,
-      "precision": 0.717948717948718,
-      "recall": 0.7777777777777778,
+      "precision": 0.7435897435897436,
+      "recall": 0.8055555555555556,
       "judged": true
     },
     "sh_credit_bureau_disputes": {
       "line": "Shared",
       "support": 29,
-      "precision": 0.8260869565217391,
+      "precision": 0.7916666666666666,
       "recall": 0.6551724137931034,
       "judged": false
     }
@@ -800,12 +800,7 @@
     {
       "label": "cb_fraud_disputes",
       "predicted": "ca_card_disputes",
-      "count": 5
-    },
-    {
-      "label": "sh_credit_bureau_disputes",
-      "predicted": "cb_fraud_disputes",
-      "count": 5
+      "count": 6
     },
     {
       "label": "ca_card_personal_loan_servicing",
@@ -843,12 +838,31 @@
       "count": 3
     },
     {
+      "label": "sh_credit_bureau_disputes",
+      "predicted": "cb_fraud_disputes",
+      "count": 3
+    },
+    {
       "label": "cb_account_servicing",
       "predicted": "cb_fraud_disputes",
       "count": 3
     }
   ],
   "tune_error_examples": [
+    {
+      "split": "tune",
+      "label": "cb_fraud_disputes",
+      "predicted": "ca_card_disputes",
+      "p": 0.99,
+      "narrative_head": "On XX/XX/year>, I was charged approximately {$1300.00} by XXXX for a reservation. Prior to this charge, I attempted to cancel the reservation before the cancellation policy penalty window was in effect. Despite this, I was still charged the full amount. On XX/XX/year>, I filed a dispute with Wells Fargo and was issued a provisional credit for the full amount. On the same day, XXXX issued a partial"
+    },
+    {
+      "split": "tune",
+      "label": "cb_account_servicing",
+      "predicted": "cb_fraud_disputes",
+      "p": 0.99,
+      "narrative_head": "I suffered property loss or stolen in the amount of over {$250000.00} when Wells Fargo Bank merge with XXXX XXXX in XXXX. I rented a Safe Deposit Box form XXXX after XXXX XXXX of XXXX and in XXXX with XXXX XXXX XXXX arranged to pay for rental fees with automatic withdrawal over draft protection. XXXX XXXX XXXX in XXXX merge with Wachovia Bank and the account and contract remained. In XXXX Wells Fa"
+    },
     {
       "split": "tune",
       "label": "sh_credit_bureau_disputes",
@@ -865,20 +879,6 @@
     },
     {
       "split": "tune",
-      "label": "cb_fraud_disputes",
-      "predicted": "ca_card_disputes",
-      "p": 0.98,
-      "narrative_head": "On XX/XX/year>, I was charged approximately {$1300.00} by XXXX for a reservation. Prior to this charge, I attempted to cancel the reservation before the cancellation policy penalty window was in effect. Despite this, I was still charged the full amount. On XX/XX/year>, I filed a dispute with Wells Fargo and was issued a provisional credit for the full amount. On the same day, XXXX issued a partial"
-    },
-    {
-      "split": "tune",
-      "label": "cb_account_servicing",
-      "predicted": "cb_fraud_disputes",
-      "p": 0.98,
-      "narrative_head": "I suffered property loss or stolen in the amount of over {$250000.00} when Wells Fargo Bank merge with XXXX XXXX in XXXX. I rented a Safe Deposit Box form XXXX after XXXX XXXX of XXXX and in XXXX with XXXX XXXX XXXX arranged to pay for rental fees with automatic withdrawal over draft protection. XXXX XXXX XXXX in XXXX merge with Wachovia Bank and the account and contract remained. In XXXX Wells Fa"
-    },
-    {
-      "split": "tune",
       "label": "sh_closures_restrictions",
       "predicted": "cb_fraud_disputes",
       "p": 0.98,
@@ -888,134 +888,120 @@
       "split": "tune",
       "label": "sh_credit_bureau_disputes",
       "predicted": "cb_fraud_disputes",
-      "p": 0.92,
+      "p": 0.93,
       "narrative_head": "My XXXX credit report shows that I opened an account with Bank of America in XX/XX/year>. I have not opened any credit card with Bank of America at all. I called Bank of America and they said that they do not have a credit card under my Social Security number. XXXX says that the card is mine. The card is not mine. I do not have an account with Bank of America."
     },
     {
       "split": "tune",
       "label": "hl_servicing_escrow",
       "predicted": "hl_loss_mitigation",
-      "p": 0.91,
+      "p": 0.92,
       "narrative_head": "XXXX XXXX XXXX was closed by the FDIC on XX/XX/XXXX. FDIC became receiver and confirmed my loan was never transferred to JPMorgan Chase. Despite this, Chase recorded a XXXX Assignment of Mortgage to XXXX as Trustee for XXXX XXXX. This assignment is impossible because XXXX no longer existed, the trust was extinguished in XXXX, and the bonds were canceled in the WMI Liquidation. XXXX confirmed they "
-    },
-    {
-      "split": "tune",
-      "label": "ca_collections_recoveries",
-      "predicted": "ca_card_disputes",
-      "p": 0.91,
-      "narrative_head": "Good Morning, This correspondence serves as a formal follow-up regarding my previously filed complaints with the CFPB under the following case numbers : * XXXX * XXXX * XXXX From the outset of this matter, Wells Fargo has demonstrated a pattern XXXX XXXX, lack of transparency, and procedural failure that has significantly impacted me as a consumer. On XX/XX/year>, at approximately XXXX PM, I conta"
-    },
-    {
-      "split": "tune",
-      "label": "sh_closures_restrictions",
-      "predicted": "cb_account_servicing",
-      "p": 0.9,
-      "narrative_head": "I updated my new phone which Citibank two weeks ago I was told it would take 48 hours for my number to be verified in my account two weeks later now its XX/XX/XXXX I call because I dont have access to my account they tell me that the number that I have on file doesnt match its their issue because they did not update my number when I called to update it. I cant get one text I cant access my account"
     },
     {
       "split": "tune",
       "label": "sh_credit_bureau_disputes",
       "predicted": "ca_card_personal_loan_servicing",
-      "p": 0.89,
+      "p": 0.92,
       "narrative_head": "I had a one-time XXXX late payment on my Capital One card due to my grandmother passing .. Ive been a customer for XXXX years with perfect history before/after. I paid the account current and made payment on my other cards to show financial responsibility. I requested a goodwill adjustment to remove the late as a one-time courtesy and was denied. Im asking CFPBs help to request Cap1 reconsider a g"
     },
     {
       "split": "tune",
-      "label": "ca_card_personal_loan_servicing",
-      "predicted": "cb_account_servicing",
-      "p": 0.88,
-      "narrative_head": "I contacted Citi to access my credit card statements online as they were unavailable. I reached out numerous times and finally I wrote a better business bureau complaint. The complaint stated that I needed my credit card statement in order to file my taxes. I received a letter and a call from the XXXX management team on XX/XX/XXXX from Citi stating in writing ( attached ) and on the phone that the"
-    },
-    {
-      "split": "tune",
-      "label": "ca_card_personal_loan_servicing",
-      "predicted": "cb_account_servicing",
-      "p": 0.88,
-      "narrative_head": "I called Citibank customer service in XXXX, XXXX and XXXX of XXXX and spoke to a customer service rep each time at length about getting access to historical cc statements online or in the mail for all months XX/XX/XXXX - XX/XX/XXXX. They told me in call # 1 that I would be given access online within a few days and that I would also receive the statements in the mail. I received one month 's statem"
-    },
-    {
-      "split": "tune",
-      "label": "ca_auto_servicing",
-      "predicted": "ca_card_personal_loan_servicing",
-      "p": 0.88,
-      "narrative_head": "These requests with their canned answers isn't fitting my needs. I am here to complain about Capital One keeping customers at arms length. They only offer a virtual assistant that is not helpful except the most basic needs. I wanted to chat with a human representative but all I get is the run around in a circle because they do not want you to be able to \" chat '' with them. Their options are to ca"
-    },
-    {
-      "split": "tune",
-      "label": "ca_card_personal_loan_servicing",
-      "predicted": "sh_closures_restrictions",
-      "p": 0.87,
-      "narrative_head": "I am a longtime Capital One credit card customer in good standing. In XX/XX/year>, Capital One revoked my access to XXXX XXXX XXXX numbers without notice or explanation. When I log in, I receive the error : \" Looks like you're not eligible. Right now, you are not able to create or use virtual cards with XXXX. '' The virtual card management option has been removed from both the web portal and mobil"
+      "label": "ca_collections_recoveries",
+      "predicted": "ca_card_disputes",
+      "p": 0.92,
+      "narrative_head": "Good Morning, This correspondence serves as a formal follow-up regarding my previously filed complaints with the CFPB under the following case numbers : * XXXX * XXXX * XXXX From the outset of this matter, Wells Fargo has demonstrated a pattern XXXX XXXX, lack of transparency, and procedural failure that has significantly impacted me as a consumer. On XX/XX/year>, at approximately XXXX PM, I conta"
     },
     {
       "split": "tune",
       "label": "ca_collections_recoveries",
       "predicted": "sh_credit_bureau_disputes",
-      "p": 0.87,
+      "p": 0.91,
       "narrative_head": "I recently reviewed my credit report and discovered a collection account listed as XXXX XXXX XXXXXXXX XXXX XXXX XXXXXXXX which I do not recognize and do not believe is accurate. I have not received proper validation of this alleged debt as required under 15 U.S.C. 1692g ( FDCPA ), which mandates that a debt collector provide validation of the debt upon dispute. Furthermore, under 15 U.S.C. 1681s-2"
     },
     {
       "split": "tune",
-      "label": "cb_fraud_disputes",
+      "label": "sh_closures_restrictions",
+      "predicted": "cb_account_servicing",
+      "p": 0.91,
+      "narrative_head": "I updated my new phone which Citibank two weeks ago I was told it would take 48 hours for my number to be verified in my account two weeks later now its XX/XX/XXXX I call because I dont have access to my account they tell me that the number that I have on file doesnt match its their issue because they did not update my number when I called to update it. I cant get one text I cant access my account"
+    },
+    {
+      "split": "tune",
+      "label": "ca_card_personal_loan_servicing",
       "predicted": "cb_account_servicing",
       "p": 0.87,
-      "narrative_head": "On XX/XX/2026, I deposited cash into a Chase ATM in multiple batches. The first two deposits were successfully accepted, totaling approximately {$2300.00}, which the bank has acknowledged. During the third deposit, the ATM displayed an updating message, then restarted and showed an error. At one point, my card could not be retrieved. The transaction was interrupted and never completed, and no rece"
+      "narrative_head": "I am a XXXX XXXX for XXXX years, enrolled in paperless statements. My billing cycle ends on the XXXX of the month, and I received an email on XX/XX/XXXX notifying my that my paperless statement is available online. The website shows an error message when I attempt to download or view the PDF of my current statement. It is XX/XX/XXXX and I still can not download the current statement. I asked for h"
+    },
+    {
+      "split": "tune",
+      "label": "ca_card_personal_loan_servicing",
+      "predicted": "cb_account_servicing",
+      "p": 0.87,
+      "narrative_head": "I called Citibank customer service in XXXX, XXXX and XXXX of XXXX and spoke to a customer service rep each time at length about getting access to historical cc statements online or in the mail for all months XX/XX/XXXX - XX/XX/XXXX. They told me in call # 1 that I would be given access online within a few days and that I would also receive the statements in the mail. I received one month 's statem"
     },
     {
       "split": "tune",
       "label": "cb_fraud_disputes",
       "predicted": "cb_account_servicing",
-      "p": 0.87,
-      "narrative_head": "On XX/XX/XXXX at approximately XXXX to XXXX I drove up to a Bank Of America ( Drive Thru ) ATM located at XXXX XXXX, XXXX XXXX, TX XXXX. I inserted my debit card and provided my pin before selecting make deposit. The machine said to insert up to XXXX bills at once. I placed {$3000.00} dollars ( 30x $ XXXX ) into the machine and it grabbed it. The machine then displayed an error message saying some"
+      "p": 0.86,
+      "narrative_head": "On XX/XX/2026, I deposited cash into a Chase ATM in multiple batches. The first two deposits were successfully accepted, totaling approximately {$2300.00}, which the bank has acknowledged. During the third deposit, the ATM displayed an updating message, then restarted and showed an error. At one point, my card could not be retrieved. The transaction was interrupted and never completed, and no rece"
+    },
+    {
+      "split": "tune",
+      "label": "ca_card_personal_loan_servicing",
+      "predicted": "sh_closures_restrictions",
+      "p": 0.84,
+      "narrative_head": "I am a longtime Capital One credit card customer in good standing. In XX/XX/year>, Capital One revoked my access to XXXX XXXX XXXX numbers without notice or explanation. When I log in, I receive the error : \" Looks like you're not eligible. Right now, you are not able to create or use virtual cards with XXXX. '' The virtual card management option has been removed from both the web portal and mobil"
+    },
+    {
+      "split": "tune",
+      "label": "sh_closures_restrictions",
+      "predicted": "cb_fraud_disputes",
+      "p": 0.84,
+      "narrative_head": "It is well documented. I need the authority that can provide fair relief to take action because the banks actions and inactions have destroyed my life and the bank refuses to provide fair relief. Their previous consent orders and stipulation orders describe what they say they remedied and yet in XXXX we're still doing to me the customer 4 years after closing my account. In XXXX they contacted myse"
     },
     {
       "split": "tune",
       "label": "ca_card_personal_loan_servicing",
       "predicted": "cb_account_servicing",
       "p": 0.84,
-      "narrative_head": "I am a XXXX XXXX for XXXX years, enrolled in paperless statements. My billing cycle ends on the XXXX of the month, and I received an email on XX/XX/XXXX notifying my that my paperless statement is available online. The website shows an error message when I attempt to download or view the PDF of my current statement. It is XX/XX/XXXX and I still can not download the current statement. I asked for h"
+      "narrative_head": "I contacted Citi to access my credit card statements online as they were unavailable. I reached out numerous times and finally I wrote a better business bureau complaint. The complaint stated that I needed my credit card statement in order to file my taxes. I received a letter and a call from the XXXX management team on XX/XX/XXXX from Citi stating in writing ( attached ) and on the phone that the"
     },
     {
       "split": "tune",
       "label": "ca_collections_recoveries",
       "predicted": "cb_fraud_disputes",
-      "p": 0.84,
+      "p": 0.83,
       "narrative_head": "THIS DEBT WAS FROM IDENTITY THEFT WAY BACK XXXX. I HAVE NO IDEA WHAT PERSON OBTAINED MY IDENTITY OR ACQUIRED A CREDIT CARD INMY NAME. BUT ITS OVER 5 YEARS AND NOW A DEBT BUYER IS RUINING MY CREDIT BASSED UPON AN IDENTITY THEFT ISSUE THAT CITIBANK REFUSED TO FOLLOW THROUGH ON ANY INVESTIGATION. THIS COLLECTION NEEDS TO BE DELETED PERMANENTLY!!! DEMAND FOR DEBT VALIDATION, PROOF OF OWNERSHIP, CHAIN "
     },
     {
       "split": "tune",
-      "label": "sh_closures_restrictions",
-      "predicted": "cb_payments_transfers",
+      "label": "cb_opening_onboarding",
+      "predicted": "ca_card_applications",
       "p": 0.83,
-      "narrative_head": "Dear CFPB Complaint Handling Team, I am writing on behalf of XXXX XXXX XXXX XXXX XXXX XXXX, a film production company legally registered in XXXX, to file a formal complaint against JPMorgan Chase Bank regarding the prolonged and unresolved handling of a {$50000.00} check. Case Summary On XX/XX/XXXX, our company issued a {$50000.00} check from our XXXX XXXX XXXX account, payable to Production Manag"
+      "narrative_head": "Approximately in XXXX 2026 I was denied a joint account with my elderly grandmother with no explanation given from Chase Bank . I have been denied many times before for credit cards as well through this bank with no explanation given. I have never owed them any debt and have had accounts with them in the past."
     },
     {
       "split": "tune",
-      "label": "ca_collections_recoveries",
-      "predicted": "ca_auto_servicing",
-      "p": 0.83,
-      "narrative_head": "I entered into a temporary payment reduction ( hardship ) arrangement with Capital One Auto Finance on my auto loan account [ account number ]. The arrangement required a payment of {$370.00} by XX/XX/year>. The bank account previously linked to my Capital One Auto Finance account had been closed due to fraud, so I made the required payment by debit card instead. The payment processed and was with"
-    },
-    {
-      "split": "tune",
-      "label": "sh_closures_restrictions",
-      "predicted": "cb_fraud_disputes",
+      "label": "sh_credit_bureau_disputes",
+      "predicted": "sh_closures_restrictions",
       "p": 0.82,
-      "narrative_head": "It is well documented. I need the authority that can provide fair relief to take action because the banks actions and inactions have destroyed my life and the bank refuses to provide fair relief. Their previous consent orders and stipulation orders describe what they say they remedied and yet in XXXX we're still doing to me the customer 4 years after closing my account. In XXXX they contacted myse"
-    },
-    {
-      "split": "tune",
-      "label": "cb_account_servicing",
-      "predicted": "cb_fraud_disputes",
-      "p": 0.81,
-      "narrative_head": "So I was online gambling beginning of XXXX and I lost {$17000.00} because Wells Fargo kept on say stating that there were money in my checking account when there was not so every time I requested money to be transferred to an online gambling site it went through thousands of thousands of dollars."
+      "narrative_head": "This account is with Bank of America. The account is and historic account its over XXXX XXXX XXXX. Both accounts needs to be removed from XXXX."
     },
     {
       "split": "tune",
       "label": "ca_card_personal_loan_servicing",
       "predicted": "ca_card_disputes",
-      "p": 0.81,
+      "p": 0.82,
       "narrative_head": "I am writing to dispute and demand reversal of an annual fee charged to my XXXX credit card account immediately prior to the transfer/conversion of the account portfolio to Citibank. XXXX assessed an annual fee to my account on XX/XX/XXXX. I sent a dispute letter to the address located on my statement, when I received the statement, saying that I was under the impression from the letter sent by XX"
+    },
+    {
+      "split": "tune",
+      "label": "cb_fraud_disputes",
+      "predicted": "cb_account_servicing",
+      "p": 0.82,
+      "narrative_head": "On XX/XX/XXXX at approximately XXXX to XXXX I drove up to a Bank Of America ( Drive Thru ) ATM located at XXXX XXXX, XXXX XXXX, TX XXXX. I inserted my debit card and provided my pin before selecting make deposit. The machine said to insert up to XXXX bills at once. I placed {$3000.00} dollars ( 30x $ XXXX ) into the machine and it grabbed it. The machine then displayed an error message saying some"
     },
     {
       "split": "tune",
@@ -1023,35 +1009,49 @@
       "predicted": "cb_fraud_disputes",
       "p": 0.81,
       "narrative_head": "Ok I bank at Chase Bank. I started with XXXX I had to transfer XXXX into anither savings account. But the XXXX that was left in my savings account has been misused .. every morning when I wake up I start with a transfer, before every transaction I would transfer money, wake up and my account was at XXXX this bank is saying I'm overdrafting every day or week. I use my ATM pin which means money shou"
+    },
+    {
+      "split": "tune",
+      "label": "ca_collections_recoveries",
+      "predicted": "ca_auto_servicing",
+      "p": 0.81,
+      "narrative_head": "I entered into a temporary payment reduction ( hardship ) arrangement with Capital One Auto Finance on my auto loan account [ account number ]. The arrangement required a payment of {$370.00} by XX/XX/year>. The bank account previously linked to my Capital One Auto Finance account had been closed due to fraud, so I made the required payment by debit card instead. The payment processed and was with"
+    },
+    {
+      "split": "tune",
+      "label": "sh_credit_bureau_disputes",
+      "predicted": "cb_fraud_disputes",
+      "p": 0.8,
+      "narrative_head": "I am disputing a Bank of America account that is the result of identity theft. I submitted a valid identity theft report, including an FTC affidavit and police report, identifying this account as fraudulent. Despite this, Bank of America continues to report the account and has failed to provide any documentation proving that I opened or authorized it. I requested full verification, including a sig"
     }
   ],
   "signals": {
     "severity_distribution": {
-      "1": 354,
-      "2": 109,
-      "0": 36,
+      "1": 356,
+      "2": 106,
+      "0": 37,
       "3": 1
     },
-    "vulnerable_flag_rate": 0.172,
-    "regulatory_risk_flag_rate": 0.312,
+    "vulnerable_flag_rate": 0.178,
+    "regulatory_risk_flag_rate": 0.318,
     "risk_flag_rates": {
-      "alleged_deception": 0.284,
+      "alleged_deception": 0.288,
       "alleged_discrimination": 0.012,
-      "threats_or_harassment": 0.038
+      "threats_or_harassment": 0.04
     },
     "injection_flag_rate": 0.0,
     "note": "Severity and risk flags have no ground-truth labels yet; distributions only."
   },
   "ops": {
-    "latency_ms_p50": 51.259157499998764,
-    "latency_ms_p95": 82.43087630000471,
+    "latency_ms_p50": 40.53573249998976,
+    "latency_ms_p95": 59.296681949993506,
     "cost_usd_total": 0.058526832,
     "cost_usd_per_case": 6.160719157894738e-05
   },
   "cfpb_rule_key": {
     "n": 1000,
-    "sub_team_accuracy": 0.544,
-    "business_line_accuracy": 0.742
+    "sub_team_accuracy": 0.543,
+    "business_line_accuracy": 0.748
   },
   "baseline_rules": {
     "coverage": 0.944,
